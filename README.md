@@ -50,4 +50,4 @@
 
 Kotlin · Spring Boot · Python · FastAPI · React · TypeScript · JavaScript · SQL · PostgreSQL · MySQL · Docker · GitHub Actions
 
-[GitHub](https://github.com/lightleaping) · [Email](mailto:workingskyroad@gmail.com)
+[GitHub] https://github.com/lightleaping · [Email] workingskyroad@gmail.com
