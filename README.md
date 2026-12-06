@@ -48,6 +48,6 @@
 
 ## Product & Engineering
 
-Kotlin · Spring Boot · Python · FastAPI · React · JavaScript · SQL · PostgreSQL · MySQL · Docker · GitHub Actions
+Kotlin · Spring Boot · Python · FastAPI · React · TypeScript · JavaScript · SQL · PostgreSQL · MySQL · Docker · GitHub Actions
 
 [GitHub](https://github.com/lightleaping) · [Email](mailto:workingskyroad@gmail.com)
