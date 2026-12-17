@@ -6,14 +6,13 @@
 
 ## Featured Projects
 
-### [Structured Bloom](https://github.com/lightleaping/structured-bloom-ai-service)
+### [LogGuard](https://github.com/lightleaping/case-based-anomaly-agent)
 
-정리되지 않은 상태 때문에 무엇을 할지 결정하기 어려운 사용자가, 현재 가능한 작은 행동을 선택하고 실행·회고까지 마칠 수 있도록 만든 웰빙 PWA입니다.
+웹 로그의 이상 징후를 사건으로 연결하고, 운영자가 근거를 확인해 조사·기록·보고서까지 처리할 수 있게 만든 운영 도구입니다.
 
-- 수업 과제로 공개한 첫 버전과 교수님 피드백을 바탕으로 제품 흐름 재설계
-- 상태·시간·원하는 변화·부담 입력부터 행동 비교·실행·회고까지 연결
-- 문제 정의, UX, Frontend, Backend, API, 테스트, 배포·운영을 혼자 담당
-- [최종 MVP](https://s23.aiweb2026.site/mvp/) · [개선 전 버전](https://s23.aiweb2026.site/app/)
+- 5인 팀 프로젝트에서 팀 리드와 근거 기반 AI Agent·Backend 담당
+- 마지막 단계에서 초기 구현을 검토하고 운영형 제품 흐름으로 재설계
+- Kotlin API, Python AI, Next.js, PostgreSQL, Nginx와 Docker를 연결한 최종 시스템 구축 주도
 
 ### [BizTalk AI](https://github.com/lightleaping/biztalk-ai)
 
@@ -23,13 +22,14 @@
 - AI 대화, 답변별 피드백, 취약 표현 복습과 커뮤니티 공유 연결
 - 문제 정의, UX, Frontend, Backend, AI 연동, Android 앱과 테스트를 혼자 구현
 
-### [LogGuard](https://github.com/lightleaping/case-based-anomaly-agent)
+### [Structured Bloom](https://github.com/lightleaping/structured-bloom-ai-service)
 
-웹 로그의 이상 징후를 사건으로 연결하고, 운영자가 근거를 확인해 조사·기록·보고서까지 처리할 수 있게 만든 운영 도구입니다.
+정리되지 않은 상태 때문에 무엇을 할지 결정하기 어려운 사용자가, 현재 가능한 작은 행동을 선택하고 실행·회고까지 마칠 수 있도록 만든 웰빙 PWA입니다.
 
-- 5인 팀 프로젝트에서 팀 리드와 근거 기반 AI Agent·Backend 담당
-- 마지막 단계에서 초기 구현을 검토하고 운영형 제품 흐름으로 재설계
-- Kotlin API, Python AI, Next.js, PostgreSQL, Nginx와 Docker를 연결한 최종 시스템 구축 주도
+- 수업 과제로 공개한 첫 버전과 교수님 피드백을 바탕으로 제품 흐름 재설계
+- 상태·시간·원하는 변화·부담 입력부터 행동 비교·실행·회고까지 연결
+- 문제 정의, UX, Frontend, Backend, API, 테스트, 배포·운영을 혼자 담당
+- [최종 MVP](https://s23.aiweb2026.site/mvp/) · [개선 전 버전](https://s23.aiweb2026.site/app/)
 
 ## How I Build
 
